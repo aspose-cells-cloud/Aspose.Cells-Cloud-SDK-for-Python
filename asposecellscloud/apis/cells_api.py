@@ -442,6 +442,56 @@ class CellsApi(object):
 
 
     # <summary>
+    # Deprecated: Use String) instead.
+    # This endpoint exists only for backward compatibility with clients that used the misspelled
+    # route calculate/aggergate/color. It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="AggregateCellsByColor_DeprecatedRequest" /></param>
+    def aggregate_cells_by_color__deprecated(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.aggregate_cells_by_color__deprecated_with_http_info(request,**kwargs)
+        else:
+            (data) = self.aggregate_cells_by_color__deprecated_with_http_info(request,**kwargs)
+            return data
+
+    def aggregate_cells_by_color__deprecated_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method aggregate_cells_by_color__deprecated" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
     # </summary>
     # <param name="request">Request. <see cref="MathCalculateRequest" /></param>
     def math_calculate(self, request, **kwargs):
@@ -495,6 +545,7 @@ class CellsApi(object):
 
 
     # <summary>
+    # Calculates a formula expression and returns the result.
     # </summary>
     # <param name="request">Request. <see cref="CalculationFormulaRequest" /></param>
     def calculation_formula(self, request, **kwargs):
@@ -3261,7 +3312,7 @@ class CellsApi(object):
 
 
     # <summary>
-    # Get all merged cell area form a local spreadsheet worksheet.
+    # Get all merged cell areas from a local spreadsheet worksheet.
     # </summary>
     # <param name="request">Request. <see cref="GetMergedCellsInWorksheetRequest" /></param>
     def get_merged_cells_in_worksheet(self, request, **kwargs):
@@ -3309,6 +3360,7 @@ class CellsApi(object):
 
 
     # <summary>
+    # Accepts all tracked changes (revisions) in the local spreadsheet.
     # </summary>
     # <param name="request">Request. <see cref="AcceptAllRevisionsRequest" /></param>
     def accept_all_revisions(self, request, **kwargs):
@@ -3362,6 +3414,7 @@ class CellsApi(object):
 
 
     # <summary>
+    # Accepts all tracked changes (revisions) in a remote spreadsheet.
     # </summary>
     # <param name="request">Request. <see cref="AcceptAllRevisionsInRemoteSpreadsheetRequest" /></param>
     def accept_all_revisions_in_remote_spreadsheet(self, request, **kwargs):
@@ -3415,7 +3468,7 @@ class CellsApi(object):
 
 
     # <summary>
-    # Structurally convert the core metadata, worksheets, tables, pivot tables, charts, shapes, and other information of an Excel workbook into a JObject type JSON object, for scenarios such as data export, API responses, and log recording.
+    # Extracts the structural information of a local spreadsheet as a JSON object.
     # </summary>
     # <param name="request">Request. <see cref="GetSpreadsheetStructureRequest" /></param>
     def get_spreadsheet_structure(self, request, **kwargs):
@@ -3463,7 +3516,7 @@ class CellsApi(object):
 
 
     # <summary>
-    # Structurally convert the core metadata, worksheets, tables, pivot tables, charts, shapes, and other information of an Excel workbook into a JObject type JSON object, for scenarios such as data export, API responses, and log recording.
+    # Extracts the structural information of a remote spreadsheet as a JSON object.
     # </summary>
     # <param name="request">Request. <see cref="GetStructureInRemoteSpreadsheetRequest" /></param>
     def get_structure_in_remote_spreadsheet(self, request, **kwargs):
@@ -3619,6 +3672,7 @@ class CellsApi(object):
 
 
     # <summary>
+    # Adds digital signatures to Excel spreadsheets using X.509 certificates (.pfx files) for document authentication and integrity verification.
     # </summary>
     # <param name="request">Request. <see cref="SpreadsheetDigitalsignatureRequest" /></param>
     def spreadsheet_digitalsignature(self, request, **kwargs):
@@ -3672,6 +3726,7 @@ class CellsApi(object):
 
 
     # <summary>
+    # Generates reports using Smart Marker template technology with JSON data.
     # </summary>
     # <param name="request">Request. <see cref="SmartMarkerTemplateRequest" /></param>
     def smart_marker_template(self, request, **kwargs):
@@ -3750,6 +3805,56 @@ class CellsApi(object):
                 raise TypeError(
                     "Got an unexpected keyword argument '%s'"
                     " to method search_all_text_items_in_remote_spreadsheet" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
+    # Deprecated PUT route for String).
+    # This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route.
+    # It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="SearchAllTextItemsInRemoteSpreadsheet_LegacyPutRequest" /></param>
+    def search_all_text_items_in_remote_spreadsheet__legacy_put(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.search_all_text_items_in_remote_spreadsheet__legacy_put_with_http_info(request,**kwargs)
+        else:
+            (data) = self.search_all_text_items_in_remote_spreadsheet__legacy_put_with_http_info(request,**kwargs)
+            return data
+
+    def search_all_text_items_in_remote_spreadsheet__legacy_put_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method search_all_text_items_in_remote_spreadsheet__legacy_put" % key
                 )
             params[key] = val
         del params['kwargs'] 
@@ -3917,6 +4022,56 @@ class CellsApi(object):
 
 
     # <summary>
+    # Deprecated PUT route for String).
+    # This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route.
+    # It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="SearchContentInRemoteSpreadsheet_LegacyPutRequest" /></param>
+    def search_content_in_remote_spreadsheet__legacy_put(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.search_content_in_remote_spreadsheet__legacy_put_with_http_info(request,**kwargs)
+        else:
+            (data) = self.search_content_in_remote_spreadsheet__legacy_put_with_http_info(request,**kwargs)
+            return data
+
+    def search_content_in_remote_spreadsheet__legacy_put_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method search_content_in_remote_spreadsheet__legacy_put" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
     # Search text in the worksheet of remoted spreadsheet.
     # </summary>
     # <param name="request">Request. <see cref="SearchContentInRemoteWorksheetRequest" /></param>
@@ -3965,6 +4120,56 @@ class CellsApi(object):
 
 
     # <summary>
+    # Deprecated PUT route for String).
+    # This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route.
+    # It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="SearchContentInRemoteWorksheet_LegacyPutRequest" /></param>
+    def search_content_in_remote_worksheet__legacy_put(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.search_content_in_remote_worksheet__legacy_put_with_http_info(request,**kwargs)
+        else:
+            (data) = self.search_content_in_remote_worksheet__legacy_put_with_http_info(request,**kwargs)
+            return data
+
+    def search_content_in_remote_worksheet__legacy_put_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method search_content_in_remote_worksheet__legacy_put" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
     # Search text in the range of remoted spreadsheet.
     # </summary>
     # <param name="request">Request. <see cref="SearchContentInRemoteRangeRequest" /></param>
@@ -3990,6 +4195,56 @@ class CellsApi(object):
                 raise TypeError(
                     "Got an unexpected keyword argument '%s'"
                     " to method search_content_in_remote_range" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
+    # Deprecated PUT route for String).
+    # This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route.
+    # It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="SearchContentInRemoteRange_LegacyPutRequest" /></param>
+    def search_content_in_remote_range__legacy_put(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.search_content_in_remote_range__legacy_put_with_http_info(request,**kwargs)
+        else:
+            (data) = self.search_content_in_remote_range__legacy_put_with_http_info(request,**kwargs)
+            return data
+
+    def search_content_in_remote_range__legacy_put_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method search_content_in_remote_range__legacy_put" % key
                 )
             params[key] = val
         del params['kwargs'] 
@@ -4307,6 +4562,56 @@ class CellsApi(object):
 
 
     # <summary>
+    # Deprecated PUT route for String).
+    # This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route.
+    # It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest" /></param>
+    def search_broken_links_in_remote_spreadsheet__legacy_put(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.search_broken_links_in_remote_spreadsheet__legacy_put_with_http_info(request,**kwargs)
+        else:
+            (data) = self.search_broken_links_in_remote_spreadsheet__legacy_put_with_http_info(request,**kwargs)
+            return data
+
+    def search_broken_links_in_remote_spreadsheet__legacy_put_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method search_broken_links_in_remote_spreadsheet__legacy_put" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
     # Search broken links in the worksheet of remoted spreadsheet.
     # </summary>
     # <param name="request">Request. <see cref="SearchBrokenLinksInRemoteWorksheetRequest" /></param>
@@ -4355,6 +4660,56 @@ class CellsApi(object):
 
 
     # <summary>
+    # Deprecated PUT route for String).
+    # This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route.
+    # It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="SearchBrokenLinksInRemoteWorksheet_LegacyPutRequest" /></param>
+    def search_broken_links_in_remote_worksheet__legacy_put(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.search_broken_links_in_remote_worksheet__legacy_put_with_http_info(request,**kwargs)
+        else:
+            (data) = self.search_broken_links_in_remote_worksheet__legacy_put_with_http_info(request,**kwargs)
+            return data
+
+    def search_broken_links_in_remote_worksheet__legacy_put_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method search_broken_links_in_remote_worksheet__legacy_put" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
     # Search broken links in the range of remoted spreadsheet.
     # </summary>
     # <param name="request">Request. <see cref="SearchBrokenLinksInRemoteRangeRequest" /></param>
@@ -4380,6 +4735,56 @@ class CellsApi(object):
                 raise TypeError(
                     "Got an unexpected keyword argument '%s'"
                     " to method search_broken_links_in_remote_range" % key
+                )
+            params[key] = val
+        del params['kwargs'] 
+
+        http_params = request.create_http_request(self.api_client)
+        return self.api_client.call_api(http_params['path'], http_params['method'],
+                                        None,
+                                        http_params['query_params'],
+                                        http_params['header_params'],
+                                        body=http_params['body'],
+                                        post_params=http_params['form_params'],
+                                        files=http_params['files'],
+                                        response_type=http_params['response_type'],
+                                        auth_settings=http_params['auth_settings'],
+                                        callback=params.get('callback'),
+                                        _return_http_data_only=params.get('_return_http_data_only'),
+                                        _preload_content=params.get('_preload_content', True),
+                                        _request_timeout=params.get('_request_timeout'),
+                                        collection_formats=http_params['collection_formats'])
+
+
+
+    # <summary>
+    # Deprecated PUT route for String).
+    # This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route.
+    # It will be removed in a future major version.
+    # </summary>
+    # <param name="request">Request. <see cref="SearchBrokenLinksInRemoteRange_LegacyPutRequest" /></param>
+    def search_broken_links_in_remote_range__legacy_put(self, request, **kwargs):
+
+        kwargs['_return_http_data_only'] = True
+        self.check_access_token()
+        if kwargs.get('callback'):
+            return self.search_broken_links_in_remote_range__legacy_put_with_http_info(request,**kwargs)
+        else:
+            (data) = self.search_broken_links_in_remote_range__legacy_put_with_http_info(request,**kwargs)
+            return data
+
+    def search_broken_links_in_remote_range__legacy_put_with_http_info(self, request, **kwargs):
+        all_params = []
+        all_params.append('callback')
+        all_params.append('_return_http_data_only')
+        all_params.append('_preload_content')
+        all_params.append('_request_timeout')
+        params = locals()
+        for key, val in iteritems(params['kwargs']):
+            if key not in all_params:
+                raise TypeError(
+                    "Got an unexpected keyword argument '%s'"
+                    " to method search_broken_links_in_remote_range__legacy_put" % key
                 )
             params[key] = val
         del params['kwargs'] 
@@ -5374,7 +5779,7 @@ class CellsApi(object):
 
 
     # <summary>
-    # Delete all blank rows that do not contain any data or other objects.
+    # Delete all blank columns that do not contain any data or other objects.
     # </summary>
     # <param name="request">Request. <see cref="RemoveSpreadsheetBlankColumnsRequest" /></param>
     def remove_spreadsheet_blank_columns(self, request, **kwargs):
@@ -5644,7 +6049,7 @@ class CellsApi(object):
 
 
     # <summary>
-    # Switch rows and columns in the spreadsheet.
+    # Transposes data in the specified range, switching rows and columns.
     # </summary>
     # <param name="request">Request. <see cref="TransposeDataRequest" /></param>
     def transpose_data(self, request, **kwargs):
@@ -5698,7 +6103,7 @@ class CellsApi(object):
 
 
     # <summary>
-    # Switch rows and columns in the spreadsheet.
+    # Unpivots data from the specified range, converting columns to rows.
     # </summary>
     # <param name="request">Request. <see cref="UnpivotRangeRequest" /></param>
     def unpivot_range(self, request, **kwargs):
@@ -5752,7 +6157,7 @@ class CellsApi(object):
 
 
     # <summary>
-    # Switch rows and columns in the spreadsheet.
+    # Unpivots data from the specified table, converting columns to rows.
     # </summary>
     # <param name="request">Request. <see cref="UnpivotTableRequest" /></param>
     def unpivot_table(self, request, **kwargs):

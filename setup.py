@@ -4,7 +4,7 @@ import sys
 from setuptools import setup, find_packages
 
 NAME = "asposecellscloud"
-VERSION = "26.9"
+VERSION = "26.10.5"
 # To install the library, run the following
 #
 # python setup.py install

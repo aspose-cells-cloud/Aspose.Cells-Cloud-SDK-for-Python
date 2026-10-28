@@ -37,6 +37,7 @@ from asposecellscloud.models.files_list import FilesList
 from asposecellscloud.models.files_upload_result import FilesUploadResult
 from asposecellscloud.models.storage_file import StorageFile
 from asposecellscloud.models.google_drive_storage_file import GoogleDriveStorageFile
+from asposecellscloud.models.shared_drive_info import SharedDriveInfo
 from asposecellscloud.models.aggregate_result_by_color import AggregateResultByColor
 from asposecellscloud.models.broken_link import BrokenLink
 from asposecellscloud.models.cell_area import CellArea

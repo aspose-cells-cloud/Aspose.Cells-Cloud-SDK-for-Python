@@ -259,5 +259,5 @@ class Configuration(object):
                "OS: {env}\n"\
                "Python Version: {pyversion}\n"\
                "Version of the API: v3.0\n"\
-               "SDK Package Version: 26.9".\
+               "SDK Package Version: 26.10.5".\
                format(env=sys.platform, pyversion=sys.version)

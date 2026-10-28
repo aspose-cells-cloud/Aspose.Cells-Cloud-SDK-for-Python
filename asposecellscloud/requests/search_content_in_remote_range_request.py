@@ -100,7 +100,7 @@ class SearchContentInRemoteRangeRequest(object):
 
         header_params = {}
         header_params['x-aspose-client'] = 'python sdk';
-        header_params['x-aspose-client-version'] = '26.9';
+        header_params['x-aspose-client-version'] = '26.10.5';
 
         form_params = []
         local_var_files = {}
@@ -125,7 +125,7 @@ class SearchContentInRemoteRangeRequest(object):
                 # specified safe chars, encode everything
                 resource_path = resource_path.replace('{%s}' % k, quote(str(v), safe='/'))
         return {
-                "method": "PUT",
+                "method": "GET",
                 "path":resource_path,
                 "query_params": query_params,
                 "header_params": header_params,

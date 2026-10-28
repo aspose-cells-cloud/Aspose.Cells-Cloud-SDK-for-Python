@@ -77,7 +77,7 @@ class AggregateCellsByColorRequest(object):
 
         header_params = {}
         header_params['x-aspose-client'] = 'python sdk';
-        header_params['x-aspose-client-version'] = '26.9';
+        header_params['x-aspose-client-version'] = '26.10.5';
 
         form_params = []
         local_var_files = {}
@@ -102,7 +102,7 @@ class AggregateCellsByColorRequest(object):
 
         # Authentication setting
         auth_settings = []
-        resource_path =  "v4.0/cells/calculate/aggergate/color"
+        resource_path =  "v4.0/cells/calculate/aggregate/color"
         # path parameters
         if path_params:
             path_params = api_client.sanitize_for_serialization(path_params)

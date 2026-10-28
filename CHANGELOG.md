@@ -1,5 +1,12 @@
 # Release History Version
 
+## Feature & Enhancements in Version v26.9
+
+| **Summary**                                                                                                   | **Category** |
+| :------------------------------------------------------------------------------------------------------------ | :----------- |
+| Enhancement CheckCloudServiceHealth: Add Aspose.Cells Cloud information description. | Improvement  |
+| Fix code-gen/swagger specification for Aspose.Cells Cloud. | Bug  |
+
 ## Feature & Enhancements in Version v26.8
 
 | **Summary**                                   | **Category** |
