@@ -12,6 +12,8 @@ Built on the **Aspose.Cells Cloud Web API**, this MIT-licensed SDK supports adva
 
 It seamlessly integrates with **AWS**, **Microsoft Azure**, and **Google Cloud**, ensuring **high availability**, **scalability**, and **data integrity**. Ideal for serverless apps, microservices, and cloud automation workflows.
 
+**Starting with version v26.11.0, the Aspose.Cells Cloud SDK adopts a new model.**
+
 ## How to install Python library about Aspose.Cells Cloud SDK
 
 - Install the Aspose.Cells Cloud Python package from the [pypi](https://pypi.org/).
