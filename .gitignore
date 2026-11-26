@@ -69,3 +69,5 @@ integrationtests/
 test-reports/
 TestData
 .sfdx/
+integration_tests/
+tests/
