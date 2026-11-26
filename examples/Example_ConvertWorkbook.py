@@ -15,15 +15,15 @@ from _common import (
     output_path,
     run,
 )
-from aspose.cells.cloud.converter import (
+from asposecellscloud.converter import (
     FORMAT_CSV,
     FORMAT_PDF,
     convert,
     workbook,
     worksheet,
 )
-from aspose.cells.cloud.datasource import FilePathSink, FilePathSource
-from aspose.cells.cloud.workbook_ref import WorkbookRef
+from asposecellscloud.datasource import FilePathSink, FilePathSource
+from asposecellscloud.workbook_ref import WorkbookRef
 
 FOLDER = "PythonSDKExamples"
 NAME = "EmployeeSalesSummary.xlsx"

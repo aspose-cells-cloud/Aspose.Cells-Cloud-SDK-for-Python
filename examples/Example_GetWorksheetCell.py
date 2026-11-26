@@ -9,7 +9,7 @@ Run from this directory:
 """
 
 from _common import client_from_env, data_path, do_request, ensure_folder, run
-from aspose.cells.cloud.requests.get_worksheet_cell_request import (
+from asposecellscloud.requests.get_worksheet_cell_request import (
     GetWorksheetCellRequest,
 )
 

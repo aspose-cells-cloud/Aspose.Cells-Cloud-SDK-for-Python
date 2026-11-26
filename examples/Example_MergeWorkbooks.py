@@ -16,9 +16,9 @@ from _common import (
     output_path,
     run,
 )
-from aspose.cells.cloud.dataprocessing import merge_spreadsheet, out_format
-from aspose.cells.cloud.datasource import FilePathSink, FilePathSource
-from aspose.cells.cloud.requests.post_workbooks_merge_request import (
+from asposecellscloud.dataprocessing import merge_spreadsheet, out_format
+from asposecellscloud.datasource import FilePathSink, FilePathSource
+from asposecellscloud.requests.post_workbooks_merge_request import (
     PostWorkbooksMergeRequest,
 )
 

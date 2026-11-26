@@ -15,14 +15,14 @@ from _common import (
     output_path,
     run,
 )
-from aspose.cells.cloud.dataprocessing import (
+from asposecellscloud.dataprocessing import (
     out_format,
     split_remote_spreadsheet,
     split_spreadsheet,
     to as split_to,
 )
-from aspose.cells.cloud.datasource import FilePathSink, FilePathSource
-from aspose.cells.cloud.workbook_ref import WorkbookRef
+from asposecellscloud.datasource import FilePathSink, FilePathSource
+from asposecellscloud.workbook_ref import WorkbookRef
 
 FOLDER = "PythonSDKExamples"
 NAME = "EmployeeSalesSummary.xlsx"

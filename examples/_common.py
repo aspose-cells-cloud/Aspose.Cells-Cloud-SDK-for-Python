@@ -5,7 +5,7 @@
 """Shared helpers for the Python SDK examples.
 
 The examples run from a checkout of ``sdks/python_sdk``; this module puts the
-SDK root on ``sys.path`` before importing ``aspose.cells.cloud``. Credentials
+SDK root on ``sys.path`` before importing ``asposecellscloud``. Credentials
 come from the standard Cells Cloud environment variables.
 """
 
@@ -19,9 +19,9 @@ SDK_ROOT = Path(__file__).resolve().parents[1]
 if str(SDK_ROOT) not in sys.path:
     sys.path.insert(0, str(SDK_ROOT))
 
-from aspose.cells.cloud import CellsCloudClient  # noqa: E402
-from aspose.cells.cloud._internal.adapter import RequestAdapter  # noqa: E402
-from aspose.cells.cloud.requests.create_folder_request import (  # noqa: E402
+from asposecellscloud import CellsCloudClient  # noqa: E402
+from asposecellscloud._internal.adapter import RequestAdapter  # noqa: E402
+from asposecellscloud.requests.create_folder_request import (  # noqa: E402
     CreateFolderRequest,
 )
 

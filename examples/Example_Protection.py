@@ -9,11 +9,11 @@ Run from this directory:
 """
 
 from _common import client_from_env, data_path, do_request, ensure_folder, run
-from aspose.cells.cloud.models import ProtectWorkbookRequest, Protection
-from aspose.cells.cloud.requests.delete_un_protect_workbook_request import (
+from asposecellscloud.models import ProtectWorkbookRequest, Protection
+from asposecellscloud.requests.delete_un_protect_workbook_request import (
     DeleteUnProtectWorkbookRequest,
 )
-from aspose.cells.cloud.requests.post_protect_workbook_request import (
+from asposecellscloud.requests.post_protect_workbook_request import (
     PostProtectWorkbookRequest,
 )
 

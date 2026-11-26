@@ -9,7 +9,7 @@ Run from this directory:
 """
 
 from _common import client_from_env, data_path, do_request, ensure_folder, run
-from aspose.cells.cloud.requests.post_workbook_calculate_formula_request import (
+from asposecellscloud.requests.post_workbook_calculate_formula_request import (
     PostWorkbookCalculateFormulaRequest,
 )
 

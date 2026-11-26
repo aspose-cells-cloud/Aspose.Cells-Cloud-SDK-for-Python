@@ -15,9 +15,9 @@ from _common import (
     output_path,
     run,
 )
-from aspose.cells.cloud.datasource import FilePathSink, FilePathSource
-from aspose.cells.cloud.searcher import replace, replace_workbook
-from aspose.cells.cloud.workbook_ref import WorkbookRef
+from asposecellscloud.datasource import FilePathSink, FilePathSource
+from asposecellscloud.searcher import replace, replace_workbook
+from asposecellscloud.workbook_ref import WorkbookRef
 
 FOLDER = "PythonSDKExamples"
 NAME = "BookText.xlsx"

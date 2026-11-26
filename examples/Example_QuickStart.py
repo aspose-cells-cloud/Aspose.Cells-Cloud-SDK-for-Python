@@ -9,8 +9,8 @@ Run from this directory:
 """
 
 from _common import client_from_env, data_path, output_path, run
-from aspose.cells.cloud.converter import FORMAT_PDF, convert
-from aspose.cells.cloud.datasource import FilePathSink, FilePathSource
+from asposecellscloud.converter import FORMAT_PDF, convert
+from asposecellscloud.datasource import FilePathSink, FilePathSource
 
 
 def main() -> None:

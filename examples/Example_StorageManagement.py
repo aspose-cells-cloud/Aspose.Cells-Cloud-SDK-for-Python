@@ -16,8 +16,8 @@ from _common import (
     output_path,
     run,
 )
-from aspose.cells.cloud.requests.delete_file_request import DeleteFileRequest
-from aspose.cells.cloud.requests.get_files_list_request import (
+from asposecellscloud.requests.delete_file_request import DeleteFileRequest
+from asposecellscloud.requests.get_files_list_request import (
     GetFilesListRequest,
 )
 

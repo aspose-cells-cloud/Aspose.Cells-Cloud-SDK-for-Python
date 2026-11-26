@@ -9,8 +9,8 @@ Run from this directory:
 """
 
 from _common import client_from_env, output_path, run
-from aspose.cells.cloud.datasource import FilePathSink, FilePathSource
-from aspose.cells.cloud.editor import (
+from asposecellscloud.datasource import FilePathSink, FilePathSource
+from asposecellscloud.editor import (
     add_worksheet,
     create_spreadsheet,
     list_worksheets,

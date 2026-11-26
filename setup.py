@@ -12,7 +12,7 @@ VERSION = "26.10.5"
 # prerequisite: setuptools
 # http://pypi.python.org/pypi/setuptools
 
-REQUIRES = ["urllib3 >= 1.15", "six >= 1.10", "certifi", "python-dateutil"]
+REQUIRES = ["urllib3 >= 1.15", "six >= 1.10", "certifi", "python-dateutil", "requests >= 2.20"]
 
 setup(
     name=NAME,
@@ -23,7 +23,7 @@ setup(
     url="https://github.com/aspose-cells-cloud/aspose-cells-cloud-python",
     keywords=["excel", "spreadsheet", "xlsx", "convert", "merge", "split", "protect", "rest api", "cloud", "aspose.cells"],
     install_requires=REQUIRES,
-    packages=['asposecellscloud', 'asposecellscloud.apis', 'asposecellscloud.models','asposecellscloud.requests'],
+    packages=find_packages(include=["asposecellscloud", "asposecellscloud.*"]),
     include_package_data=True,
     long_description="Python Cloud SDK wraps Aspose.Cells Cloud API so you could seamlessly integrate Microsoft Excel file generation, manipulation, conversion & inspection features into your own Python applications.",
     classifiers=[

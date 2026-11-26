@@ -63,10 +63,10 @@ installing the package. Outputs are written to `examples/output/`
 
 ## Notes
 
-- Import paths: `aspose.cells.cloud.converter`, `aspose.cells.cloud.editor`,
-  `aspose.cells.cloud.searcher`, `aspose.cells.cloud.dataprocessing`,
-  `aspose.cells.cloud.datasource`, `aspose.cells.cloud.requests.*`,
-  `aspose.cells.cloud.models`.
+- Import paths: `asposecellscloud.converter`, `asposecellscloud.editor`,
+  `asposecellscloud.searcher`, `asposecellscloud.dataprocessing`,
+  `asposecellscloud.datasource`, `asposecellscloud.requests.*`,
+  `asposecellscloud.models`.
 - Inputs/outputs use `FilePathSource` / `FilePathSink` (or `BytesSource` /
   `BytesSink`); facades write response bytes to the sink.
 - In the v4.0 API a local split returns a zip archive; a local merge merges
