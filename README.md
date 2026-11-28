@@ -46,7 +46,7 @@ from asposecellscloud.datasource import FilePathSink, FilePathSource
 
 
 def main() -> None:
-    client = client_from_env()
+    client = CellsCloudClient(os.environ.get("CellsCloudClientId"),os.environ.get("CellsCloudClientSecret"),os.environ.get("CellsCloudApiBaseUrl"),)
     output = output_path("EmployeeSalesSummary.pdf")
     convert(
         client,
@@ -55,8 +55,6 @@ def main() -> None:
         FORMAT_PDF,
     )
     print("Converted EmployeeSalesSummary.xlsx to", output)
-
-
 run(main)
 ```
 
@@ -106,10 +104,6 @@ run(main)
 | [DBF](https://docs.fileformat.com/ebook/epub/)                    | DBF File Format                                                                                                                                                                     |          | &radic;  |
 | [EPUB](https://docs.fileformat.com/database/dbf/)                 | database file                                                                                                                                                                       |          | &radic;  |
 | [XHTML](https://docs.fileformat.com/web/xhtml/)                   | XHTML File Format                                                                                                                                                                   |          | &radic;  |
-
-## Architecture
-
-![architecture.png](architecture.png)
 
 ## [Developer Reference](docs/DeveloperGuide.md#overview)
 
