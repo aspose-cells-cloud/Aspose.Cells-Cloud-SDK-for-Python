@@ -40,7 +40,6 @@ To begin with Aspose.Cells Cloud, here's what you need to do:
 ## Convert Excel to PDF Using Python
 
 ```python
-from _common import client_from_env, data_path, output_path, run
 from asposecellscloud.converter import FORMAT_PDF, convert
 from asposecellscloud.datasource import FilePathSink, FilePathSource
 
@@ -55,7 +54,11 @@ def main() -> None:
         FORMAT_PDF,
     )
     print("Converted EmployeeSalesSummary.xlsx to", output)
-run(main)
+try:
+    main()
+except Exception as exc:
+    print("Error:", exc)
+    raise SystemExit(1)
 ```
 
 ## Support file format
