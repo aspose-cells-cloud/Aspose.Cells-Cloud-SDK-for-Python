@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class ColorPositionType(Enum):
-    """ """
+    """
+    Specifies whether the color applies to the font or the background of a cell.
+    """
 
     swagger_types = {}
 

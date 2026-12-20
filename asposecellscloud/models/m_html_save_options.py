@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class MHtmlSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving .mhtml file.
+    """
 
     swagger_types = {
         "export_page_headers": "bool",

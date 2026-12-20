@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class ExtractTextType(Enum):
-    """ """
+    """
+    Specifies the method used to extract text from a cell value.
+    """
 
     swagger_types = {}
 

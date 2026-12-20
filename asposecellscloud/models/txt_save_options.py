@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class TxtSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving .txt file.
+    """
 
     swagger_types = {
         "quote_type": "str",

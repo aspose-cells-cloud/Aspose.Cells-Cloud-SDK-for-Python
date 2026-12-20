@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class CellArea(object):
-    """ """
+    """
+    Represent an area of cells.
+    """
 
     swagger_types = {
         "end_column": "int",

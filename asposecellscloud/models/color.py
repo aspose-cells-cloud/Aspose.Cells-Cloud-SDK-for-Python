@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class Color(object):
-    """ """
+    """
+    Color.
+    """
 
     swagger_types = {
         "a": "int",

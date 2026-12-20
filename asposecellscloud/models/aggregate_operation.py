@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class AggregateOperation(Enum):
-    """ """
+    """
+    Specifies the type of aggregate operation to perform on a set of values.
+    """
 
     swagger_types = {}
 

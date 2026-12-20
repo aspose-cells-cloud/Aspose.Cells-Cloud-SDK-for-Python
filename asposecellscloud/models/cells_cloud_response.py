@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class CellsCloudResponse(object):
-    """ """
+    """
+    Represents the CellsCloud Response.
+    """
 
     swagger_types = {
         "code": "int",

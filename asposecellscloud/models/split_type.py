@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class SplitType(Enum):
-    """ """
+    """
+    Specifies the direction in which text is split into separate cells.
+    """
 
     swagger_types = {}
 

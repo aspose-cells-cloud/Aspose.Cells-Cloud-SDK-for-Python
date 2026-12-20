@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class PaginatedSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options for pagination.
+    """
 
     swagger_types = {
         "default_font": "str",

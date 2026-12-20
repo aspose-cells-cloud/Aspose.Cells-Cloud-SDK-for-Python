@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class WordCaseType(Enum):
-    """ """
+    """
+    Defines the types of word case transformations.
+    """
 
     swagger_types = {}
 

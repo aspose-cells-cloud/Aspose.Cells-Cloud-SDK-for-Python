@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class XlsSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving .xls file.
+    """
 
     swagger_types = {
         "match_color": "bool",

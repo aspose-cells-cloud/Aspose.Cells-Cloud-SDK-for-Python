@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class OoxmlSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving ooxml file.
+    """
 
     swagger_types = {
         "export_cell_name": "bool",

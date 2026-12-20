@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class JsonSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving .json file.
+    """
 
     swagger_types = {
         "export_area": "CellArea",

@@ -29,7 +29,9 @@ from .storage_file import StorageFile
 
 
 class FileVersion(StorageFile):
-    """ """
+    """
+    File Version
+    """
 
     swagger_types = {
         "version_id": "str",

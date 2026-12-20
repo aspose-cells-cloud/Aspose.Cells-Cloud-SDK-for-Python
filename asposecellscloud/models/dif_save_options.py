@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class DifSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving dif file.
+    """
 
     swagger_types = {
         "save_format": "str",

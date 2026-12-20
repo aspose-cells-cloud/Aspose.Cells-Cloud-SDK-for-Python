@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class ConvertTextType(Enum):
-    """ """
+    """
+    Specifies the type of text conversion to apply.
+    """
 
     swagger_types = {}
 

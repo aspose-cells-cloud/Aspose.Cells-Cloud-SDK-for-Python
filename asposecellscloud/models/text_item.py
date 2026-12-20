@@ -28,7 +28,10 @@ from pprint import pformat
 
 
 class TextItem(object):
-    """ """
+    """
+    Represents a text item found during a text search operation, including its location and
+    content.
+    """
 
     swagger_types = {
         "filename": "str",

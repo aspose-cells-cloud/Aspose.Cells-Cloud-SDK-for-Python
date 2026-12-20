@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class HtmlSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving .html file.
+    """
 
     swagger_types = {
         "export_page_headers": "bool",

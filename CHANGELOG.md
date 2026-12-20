@@ -1,5 +1,17 @@
 # Release History Version
 
+## Features and Enhancements in Version v26.11
+
+| **ID**           | **Summary**                                                                  | **Category** |
+| :--------------- | :--------------------------------------------------------------------------- | :----------- |
+| CELLSCLOUD-14291 | Single-property delete returns 200 and removes nothing                       | Bug          |
+| CELLSCLOUD-14292 | htmlstring has no request body in the spec                                   | Bug          |
+| CELLSCLOUD-14293 | Secondary-axis routes answer 200 but the value read back is not the one sent | Bug          |
+| CELLSCLOUD-14294 | A string auto-filter is saved as the literal text Aspose.Cells.FilterValue   | Bug          |
+| CELLSCLOUD-14307 | Support converting worksheet page                                            | New Feature  |
+| CELLSCLOUD-14326 | Improve SmartMarkerTemplate API in Aspose.Cells Cloud                        | Improvement  |
+| CELLSCLOUD-14327 | Add new feature: support generate report                                     | New Feature  |
+
 ## Feature & Enhancements in Version v26.10
 
 | **Summary**                                                                                                  | **Category** |

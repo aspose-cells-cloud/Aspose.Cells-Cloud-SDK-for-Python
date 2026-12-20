@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class ObjectExistsExtensions(object):
-    """ """
+    """
+    File information extensions.
+    """
 
     swagger_types = {}
 

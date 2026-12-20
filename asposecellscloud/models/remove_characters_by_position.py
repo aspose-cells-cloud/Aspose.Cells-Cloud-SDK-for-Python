@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class RemoveCharactersByPosition(object):
-    """ """
+    """
+    Specifies which characters to remove based on their position within the text.
+    """
 
     swagger_types = {
         "the_first_n_characters": "int",

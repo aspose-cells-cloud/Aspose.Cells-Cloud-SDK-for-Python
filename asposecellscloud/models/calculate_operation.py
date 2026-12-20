@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class CalculateOperation(Enum):
-    """ """
+    """
+    Specifies the arithmetic operation to apply during a calculation.
+    """
 
     swagger_types = {}
 

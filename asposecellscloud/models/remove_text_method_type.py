@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class RemoveTextMethodType(Enum):
-    """ """
+    """
+    Specifies the method used to remove text from cell values.
+    """
 
     swagger_types = {}
 

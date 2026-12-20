@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class PclSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving a PCL (Printer Command Language) file.
+    """
 
     swagger_types = {
         "font_full_name": "str",

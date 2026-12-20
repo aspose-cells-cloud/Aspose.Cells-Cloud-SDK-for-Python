@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class RenderingFont(object):
-    """ """
+    """
+    Font for rendering.
+    """
 
     swagger_types = {
         "name": "str",

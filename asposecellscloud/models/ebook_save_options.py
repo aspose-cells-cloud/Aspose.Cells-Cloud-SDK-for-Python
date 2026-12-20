@@ -29,7 +29,10 @@ from .html_save_options import HtmlSaveOptions
 
 
 class EbookSaveOptions(HtmlSaveOptions):
-    """ """
+    """
+    Represents options of saving an ebook file (e.g. EPUB, MOBI). Inherits HTML export options
+    to generate the ebook content.
+    """
 
     swagger_types = {
         "export_page_headers": "bool",

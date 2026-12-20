@@ -29,7 +29,9 @@ from .cells_cloud_response import CellsCloudResponse
 
 
 class SaveResponse(CellsCloudResponse):
-    """ """
+    """
+    Represents the Save Response.
+    """
 
     swagger_types = {
         "save_result": "SaveResult",

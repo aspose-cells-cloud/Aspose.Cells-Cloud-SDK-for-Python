@@ -29,7 +29,10 @@ from enum import Enum
 
 
 class CharacterSetsType(Enum):
-    """ """
+    """
+    Defines predefined character set categories for text removal operations. Used with
+    RemoveTextMethodType.CharacterSet to specify which types of characters to remove.
+    """
 
     swagger_types = {}
 

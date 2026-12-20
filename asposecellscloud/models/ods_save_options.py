@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class OdsSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving .ods file.
+    """
 
     swagger_types = {
         "generator_type": "str",

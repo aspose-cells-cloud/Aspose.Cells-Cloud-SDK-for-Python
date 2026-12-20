@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class SaveResult(object):
-    """ """
+    """
+    Represents save result.
+    """
 
     swagger_types = {
         "documents": "list[CellsCloudFileInfo]",

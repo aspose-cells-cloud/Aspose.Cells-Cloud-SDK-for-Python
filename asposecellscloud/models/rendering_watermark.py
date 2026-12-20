@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class RenderingWatermark(object):
-    """ """
+    """
+    Watermark for rendering.
+    """
 
     swagger_types = {
         "rotation": "float",

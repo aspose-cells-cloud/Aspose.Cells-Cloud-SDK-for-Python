@@ -29,7 +29,9 @@ from .cells_cloud_response import CellsCloudResponse
 
 
 class SearchResponse(CellsCloudResponse):
-    """ """
+    """
+    Represents the response containing the results of a text search operation across a workbook.
+    """
 
     swagger_types = {
         "text_items": "list[TextItem]",

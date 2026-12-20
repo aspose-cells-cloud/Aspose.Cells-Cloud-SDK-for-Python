@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class SqlScriptSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving .sql file.
+    """
 
     swagger_types = {
         "check_if_table_exists": "bool",

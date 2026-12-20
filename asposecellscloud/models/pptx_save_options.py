@@ -29,7 +29,9 @@ from .paginated_save_options import PaginatedSaveOptions
 
 
 class PptxSaveOptions(PaginatedSaveOptions):
-    """ """
+    """
+    Represents the options of saving pptx file.
+    """
 
     swagger_types = {
         "ignore_hidden_rows": "bool",

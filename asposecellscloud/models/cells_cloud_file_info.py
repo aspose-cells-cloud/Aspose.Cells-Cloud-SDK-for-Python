@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class CellsCloudFileInfo(object):
-    """ """
+    """
+    Cells Cloud File information description.
+    """
 
     swagger_types = {
         "name": "str",

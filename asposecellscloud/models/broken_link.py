@@ -28,7 +28,10 @@ from pprint import pformat
 
 
 class BrokenLink(object):
-    """ """
+    """
+    Represents a broken hyperlink found within a spreadsheet, including its location and target
+    address.
+    """
 
     swagger_types = {
         "filename": "str",

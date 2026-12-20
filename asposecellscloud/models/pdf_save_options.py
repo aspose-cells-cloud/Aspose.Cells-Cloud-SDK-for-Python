@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class PdfSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving pdf file.
+    """
 
     swagger_types = {
         "display_doc_title": "bool",

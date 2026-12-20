@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class Range(object):
-    """ """
+    """
+    Encapsulates the object that represents a range of cells within a spreadsheet.
+    """
 
     swagger_types = {
         "column_count": "int",

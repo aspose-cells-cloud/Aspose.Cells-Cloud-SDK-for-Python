@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class XlsbSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving .xlsb file.
+    """
 
     swagger_types = {
         "export_all_column_indexes": "bool",

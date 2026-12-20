@@ -28,7 +28,10 @@ from pprint import pformat
 
 
 class SaveOptionsData(object):
-    """ """
+    """
+    Represents the data for a save operation, including the save options, target filename, and
+    storage.
+    """
 
     swagger_types = {
         "save_options": "SaveOptions",

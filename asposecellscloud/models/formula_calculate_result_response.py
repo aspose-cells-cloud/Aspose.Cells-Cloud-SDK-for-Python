@@ -29,7 +29,10 @@ from .cells_cloud_response import CellsCloudResponse
 
 
 class FormulaCalculateResultResponse(CellsCloudResponse):
-    """ """
+    """
+    Represents the response containing the calculated result of a formula in a specified
+    worksheet.
+    """
 
     swagger_types = {
         "worksheet": "str",

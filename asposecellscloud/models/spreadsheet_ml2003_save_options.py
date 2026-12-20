@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class SpreadsheetML2003SaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving .xml file.
+    """
 
     swagger_types = {
         "export_column_index_of_cell": "bool",

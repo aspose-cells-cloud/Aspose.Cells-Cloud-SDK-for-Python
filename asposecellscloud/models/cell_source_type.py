@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class CellSourceType(Enum):
-    """ """
+    """
+    Specifies the source type of cell formatting or data.
+    """
 
     swagger_types = {}
 

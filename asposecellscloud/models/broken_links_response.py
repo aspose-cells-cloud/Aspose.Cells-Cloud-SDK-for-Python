@@ -29,7 +29,9 @@ from .cells_cloud_response import CellsCloudResponse
 
 
 class BrokenLinksResponse(CellsCloudResponse):
-    """ """
+    """
+    Represents the response containing a list of broken external links found in a workbook.
+    """
 
     swagger_types = {
         "broken_links": "list[BrokenLink]",

@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class XmlSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving an XML file.
+    """
 
     swagger_types = {
         "sheet_indexes": "list[int]",

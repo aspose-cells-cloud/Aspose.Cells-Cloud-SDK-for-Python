@@ -29,7 +29,9 @@ from .cells_cloud_response import CellsCloudResponse
 
 
 class CellsCloudFileInfoResponse(CellsCloudResponse):
-    """ """
+    """
+    Represents the CellsCloudFileInfo Response.
+    """
 
     swagger_types = {
         "file_info": "CellsCloudFileInfo",

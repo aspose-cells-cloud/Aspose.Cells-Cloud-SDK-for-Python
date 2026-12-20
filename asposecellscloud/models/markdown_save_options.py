@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class MarkdownSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving .md file.
+    """
 
     swagger_types = {
         "encoding": "str",

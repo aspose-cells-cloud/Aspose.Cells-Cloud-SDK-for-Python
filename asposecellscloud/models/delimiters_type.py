@@ -29,7 +29,9 @@ from enum import Enum
 
 
 class DelimitersType(Enum):
-    """ """
+    """
+    Specifies the delimiter character used to split text.
+    """
 
     swagger_types = {}
 

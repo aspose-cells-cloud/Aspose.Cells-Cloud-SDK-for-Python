@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class ImageSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents options of saving image file.
+    """
 
     swagger_types = {
         "chart_image_type": "str",

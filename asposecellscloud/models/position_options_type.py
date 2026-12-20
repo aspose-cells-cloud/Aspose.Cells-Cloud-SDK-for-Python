@@ -29,7 +29,10 @@ from enum import Enum
 
 
 class PositionOptionsType(Enum):
-    """ """
+    """
+    Specifies the position option for inserting or removing text relative to the existing
+    content.
+    """
 
     swagger_types = {}
 

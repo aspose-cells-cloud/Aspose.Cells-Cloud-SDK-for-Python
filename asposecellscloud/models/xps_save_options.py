@@ -29,7 +29,9 @@ from .paginated_save_options import PaginatedSaveOptions
 
 
 class XpsSaveOptions(PaginatedSaveOptions):
-    """ """
+    """
+    Represents the options of saving .xps file.
+    """
 
     swagger_types = {
         "default_font": "str",

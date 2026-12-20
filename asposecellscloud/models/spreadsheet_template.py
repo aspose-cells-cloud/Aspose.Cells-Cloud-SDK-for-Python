@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class SpreadsheetTemplate(object):
-    """ """
+    """
+    Provides predefined spreadsheet template file names for common use cases.
+    """
 
     swagger_types = {}
 

@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class SvgSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving .svg file.
+    """
 
     swagger_types = {
         "sheet_index": "int",

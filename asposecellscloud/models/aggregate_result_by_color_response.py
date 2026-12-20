@@ -29,7 +29,9 @@ from .cells_cloud_response import CellsCloudResponse
 
 
 class AggregateResultByColorResponse(CellsCloudResponse):
-    """ """
+    """
+    Represents the response containing aggregate results grouped and summarized by cell color.
+    """
 
     swagger_types = {
         "aggregate_results": "list[AggregateResultByColor]",

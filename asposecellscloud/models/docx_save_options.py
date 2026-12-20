@@ -29,7 +29,9 @@ from .paginated_save_options import PaginatedSaveOptions
 
 
 class DocxSaveOptions(PaginatedSaveOptions):
-    """ """
+    """
+    Represents options of saving .docx file.
+    """
 
     swagger_types = {
         "default_font": "str",

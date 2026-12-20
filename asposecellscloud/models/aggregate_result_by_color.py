@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class AggregateResultByColor(object):
-    """ """
+    """
+    Represents the result of an aggregate operation grouped by cell background or font color.
+    """
 
     swagger_types = {
         "aggregate_operation": "str",

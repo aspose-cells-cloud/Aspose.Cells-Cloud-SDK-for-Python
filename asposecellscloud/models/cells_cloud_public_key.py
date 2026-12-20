@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class CellsCloudPublicKey(object):
-    """ """
+    """
+    Represents an RSA public key used for encryption in Cells Cloud operations.
+    """
 
     swagger_types = {
         "exponent": "str",

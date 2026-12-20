@@ -29,7 +29,9 @@ from .cells_cloud_response import CellsCloudResponse
 
 
 class CellsCloudPublicKeyResponse(CellsCloudResponse):
-    """ """
+    """
+    Represents the response containing the CellsCloud public key used for encryption operations.
+    """
 
     swagger_types = {
         "cells_cloud_public_key": "CellsCloudPublicKey",

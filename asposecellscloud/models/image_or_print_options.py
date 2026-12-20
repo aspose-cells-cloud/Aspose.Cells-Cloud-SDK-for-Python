@@ -28,7 +28,10 @@ from pprint import pformat
 
 
 class ImageOrPrintOptions(object):
-    """ """
+    """
+    Allows to specify options when rendering worksheet to images, printing worksheet or
+    rendering chart to image.
+    """
 
     swagger_types = {
         "text_cross_type": "str",

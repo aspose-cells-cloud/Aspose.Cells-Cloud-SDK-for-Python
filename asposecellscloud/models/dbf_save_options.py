@@ -29,7 +29,9 @@ from .save_options import SaveOptions
 
 
 class DbfSaveOptions(SaveOptions):
-    """ """
+    """
+    Represents the options of saving dbf file.
+    """
 
     swagger_types = {
         "export_as_string": "bool",

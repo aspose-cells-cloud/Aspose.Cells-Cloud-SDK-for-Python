@@ -29,7 +29,9 @@ from .storage_file import StorageFile
 
 
 class GoogleDriveStorageFile(StorageFile):
-    """ """
+    """
+    Google Drive file or folder information
+    """
 
     swagger_types = {
         "mime_type": "str",

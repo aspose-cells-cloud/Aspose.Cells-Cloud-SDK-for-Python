@@ -28,7 +28,9 @@ from pprint import pformat
 
 
 class SaveOptions(object):
-    """ """
+    """
+    Represents all save options
+    """
 
     swagger_types = {
         "save_format": "str",
